@@ -17,7 +17,7 @@ You retain all rights to photos you import and save. You are responsible for hav
 ## Free core and Try-On Pro
 
 - The free core allows live try-on with one garment at a time, up to three imported garments, and the standard cutout tools.
-- Try-On Pro is a one-time, non-consumable in-app purchase that unlocks unlimited imported garment slots, multi-garment layers, and the experimental complex-background extractor.
+- Try-On Pro is a one-time, non-consumable in-app purchase that unlocks unlimited imported garment slots and multi-garment layers.
 - Prices are shown in the App Store before purchase and are set per App Store storefront. Payment is charged to your Apple Account by Apple. Refunds are handled by Apple under its policies. We do not receive your payment details.
 - Trying to bypass purchase, or redistributing the App or its bundled models outside the rights granted by their licences, is not permitted.
 
